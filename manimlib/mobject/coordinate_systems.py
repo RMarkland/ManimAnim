@@ -619,8 +619,8 @@ class NumberPlane(Axes):
     default_axis_config: dict = dict(
         stroke_color=DEFAULT_MOBJECT_COLOR,
         stroke_width=2,
-        include_ticks=False,
-        include_tip=False,
+        include_ticks=True,
+        include_tip=True,
         line_to_number_buff=SMALL_BUFF,
         line_to_number_direction=DL,
     )
